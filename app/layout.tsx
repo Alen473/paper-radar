@@ -20,10 +20,10 @@ const serif = Noto_Serif_SC({
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin),
   title: '文献雷达｜再生生物学与软骨研究',
-  description: '面向再生生物学、软骨发育与基因调控研究者的文献发现与阅读网站。',
+  description: '聚合再生生物学、软骨发育、基因调控与进化生物学文献，优先推荐近期相关论文。',
   openGraph: {
     title: '文献雷达｜再生生物学与软骨研究',
-    description: '发现值得读的再生生物学、软骨发育与基因调控文献。',
+    description: '发现近期发表的再生生物学、软骨发育、基因调控与进化生物学文献。',
     images: [`${basePath}/paper-radar-social.png`],
     type: 'website',
   },

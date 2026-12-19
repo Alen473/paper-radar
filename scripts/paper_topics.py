@@ -35,7 +35,8 @@ _BIOLOGY = re.compile(
         | primates? | drosophila | arabidopsis | zebrafish | nematodes?
         | plants? | crops? | pollen | pollinat\w* | photosynth\w* | chlorophyll
         | herbivor\w* | predator\w* | prey | livestock | aquaculture
-        | ecolog\w* | ecosystems? | biodivers\w* | habitats? | vegetat\w* | corals?
+        | ecolog\w* | ecosystems? | biodivers\w* | biosphere | life[ -]forms?
+        | habitats? | vegetat\w* | corals?
         | deforestation | forests? | soil[ -]respiration | phytoplankton | plankton
         | fossilized | palaeo(?:ntolog|biolog)\w* | paleo(?:ntolog|biolog)\w*
         | phylogenom\w* | phylogeograph\w* | speciation[ -]events? | introgression
